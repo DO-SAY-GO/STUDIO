@@ -1,7 +1,7 @@
-/* STUDIO by DOSAYGO Theme - April 2025 Forecast */
-/* Blends corporate elegance, contemporary art, and adventurous spirit */
-/* Palette: Obsidian Black (#121212), Ivory White (#F8F9FA), Sage Green (#8A9A86), Vibrant Coral (#FF5E62), Teal Sky (#26A69A), Polished Silver (#D0D4D8) */
-/* Typography: 'Inter' for modern clarity, 'Playfair Display' for artistic headings, fallbacks to sans-serif/serif */
+/* STUDIO by DOSAYGO Theme - 1960s Psychedelic Road Trip */
+/* 1960s aesthetic with a psychedelic road trip vibe */
+/* Palette: Groovy Purple (#800080), Acid Yellow (#FFFF66), Hot Pink (#FF69B4), Lime Green (#32CD32), Retro White (#F5F5F5) */
+/* Typography: 'Courier New' for typewriter retro, 'Bebas Neue' for bold headings */
 
 /* Reset and Base Styles */
 * {
@@ -11,53 +11,34 @@
 }
 
 body {
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-  font-size: 18px;
-  line-height: 1.7;
-  color: #121212; /* Obsidian Black for body text */
-  background: #F8F9FA; /* Ivory White for a clean, gallery-like backdrop */
+  font-family: 'Courier New', monospace;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #FFFF66; /* Acid Yellow for body text */
+  background: #800080 url('https://www.transparenttextures.com/patterns/swirl.png'); /* Groovy Purple with swirl pattern */
   transition: background 0.3s ease, color 0.3s ease;
-}
-
-/* Dark Mode */
-@media (prefers-color-scheme: dark) {
-  body {
-    background: #121212; /* Obsidian Black for a sleek dark mode */
-    color: #D0D4D8; /* Polished Silver for contrast */
-  }
 }
 
 /* Header */
 header {
-  background: linear-gradient(135deg, #121212 0%, #26A69A 100%); /* Obsidian Black to Teal Sky, evoking a journey’s horizon */
-  padding: 2rem;
+  background: #FF69B4; /* Hot Pink for header */
+  padding: 1rem 2rem;
   text-align: center;
   position: sticky;
   top: 0;
   z-index: 10;
-  border-bottom: 2px solid #FF5E62; /* Vibrant Coral for a bold accent */
-  transition: background 0.3s ease, opacity 0.3s ease;
-}
-
-@keyframes horizonGlow {
-  0% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
-  100% { background-position: 0% 50%; }
-}
-
-header {
-  background-size: 200% 100%;
-  animation: horizonGlow 10s ease-in-out infinite;
+  border-bottom: 5px solid #32CD32; /* Lime Green border */
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
 }
 
 header h1 {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Bebas Neue', sans-serif;
   font-size: 2.5rem;
-  font-weight: 700;
-  color: #F8F9FA; /* Ivory White for contrast */
+  font-weight: normal;
+  color: #FFFF66;
   text-transform: uppercase;
-  letter-spacing: 0.05em;
-  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+  letter-spacing: 0.2em;
+  text-shadow: 2px 2px #32CD32; /* Lime Green shadow */
 }
 
 nav {
@@ -65,62 +46,62 @@ nav {
 }
 
 nav a {
-  color: #D0D4D8; /* Polished Silver for nav links */
+  font-family: 'Courier New', monospace;
+  color: #32CD32;
   text-decoration: none;
   margin: 0 1.5rem;
-  font-weight: 500;
-  transition: color 0.3s ease, transform 0.2s ease;
+  font-size: 1.2rem;
+  padding: 0.5rem 1rem;
+  border: 2px solid #32CD32;
+  border-radius: 5px;
+  background: #800080;
+  transition: background 0.3s ease, color 0.3s ease;
 }
 
 nav a:hover {
-  color: #FF5E62; /* Vibrant Coral for a vibrant hover effect */
-  transform: scale(1.1);
-}
-
-nav a:focus {
-  outline: 2px solid #FF5E62; /* Vibrant Coral for focus visibility */
-  outline-offset: 2px;
+  background: #32CD32;
+  color: #800080;
 }
 
 /* Main Content */
 main {
-  max-width: 1100px; /* Wider for a corporate feel */
-  margin: 4rem auto;
+  max-width: 900px;
+  margin: 2rem auto;
   padding: 0 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
 }
 
 article {
-  background: rgba(255, 255, 255, 0.95); /* Clean, gallery-like frosted glass */
-  border-radius: 0.75rem;
-  padding: 3.5rem;
-  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.1);
-  backdrop-filter: blur(12px);
-  margin-bottom: 4rem;
+  background: #F5F5F5; /* Retro White for articles */
+  border: 3px solid #FF69B4; /* Hot Pink border */
+  padding: 2rem;
+  box-shadow: 5px 5px 0 #32CD32; /* Lime Green shadow */
   position: relative;
-  border-left: 4px solid #26A69A; /* Teal Sky for an adventurous accent */
 }
 
 article h2 {
-  font-family: 'Playfair Display', serif;
-  font-size: 2.6rem;
-  font-weight: 600;
-  color: #121212; /* Obsidian Black for headings */
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2rem;
+  font-weight: normal;
+  color: #800080;
   margin-bottom: 1.5rem;
-  letter-spacing: 0.02em;
+  text-align: center;
+  text-transform: uppercase;
 }
 
 article h3 {
-  font-family: 'Inter', sans-serif;
-  font-size: 1.8rem;
-  font-weight: 500;
-  color: #121212; /* Obsidian Black for subheadings */
+  font-family: 'Courier New', monospace;
+  font-size: 1.6rem;
+  font-weight: normal;
+  color: #FF69B4;
   margin: 1.5rem 0 0.5rem;
 }
 
 article p {
   margin-bottom: 1.5rem;
   text-align: justify;
-  letter-spacing: 0.01em;
 }
 
 article ul {
@@ -135,201 +116,92 @@ article ul li {
 }
 
 article ul li:before {
-  content: '•';
+  content: '???';
   position: absolute;
   left: 0;
-  color: #FF5E62; /* Vibrant Coral for bullet points */
   font-size: 1.2rem;
 }
 
 /* Author Info */
 .author {
   font-style: italic;
-  color: #8A9A86; /* Sage Green for a natural, adventurous accent */
+  color: #800080;
   margin-bottom: 1.5rem;
   font-size: 0.95rem;
+  text-align: center;
 }
 
 /* Image Placeholders */
 img {
   display: block;
   width: 100%;
-  max-width: 800px;
+  max-width: 300px;
   height: auto;
   margin: 2rem auto;
-  border: 2px solid #D0D4D8; /* Polished Silver for a sleek border */
-  border-radius: 0.5rem;
-  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-img:hover {
-  transform: scale(1.03);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
-}
-
-img::before {
-  content: attr(alt);
-  display: block;
-  text-align: center;
-  padding: 1rem;
-  background: #121212; /* Obsidian Black for placeholder background */
-  color: #D0D4D8; /* Polished Silver for placeholder text */
-  font-size: 0.9rem;
+  border: 3px solid #32CD32;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
 }
 
 /* Code Blocks */
 pre {
   font-family: 'Courier New', monospace;
-  background: #121212; /* Obsidian Black for a modern, artistic look */
+  background: #800080;
   padding: 1.5rem;
-  border-radius: 0.5rem;
   margin: 1.5rem 0;
-  border-left: 4px solid #FF5E62; /* Vibrant Coral for an artistic accent */
   box-sizing: border-box;
-  position: relative;
   overflow-x: auto;
+  border: 2px solid #FF69B4;
 }
 
 code {
   line-height: 1.6;
   white-space: pre-wrap;
   word-break: break-word;
-  color: #D0D4D8; /* Polished Silver for code text */
-}
-
-/* Artistic Code Block Effect: Subtle Texture on Hover */
-pre:hover::after {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: linear-gradient(
-    45deg,
-    rgba(255, 94, 98, 0.1) 0%,
-    transparent 50%,
-    rgba(255, 94, 98, 0.1) 100%
-  );
-  pointer-events: none;
-}
-
-/* Micro-Animations for Artistic Vibe */
-article:hover {
-  transform: translateY(-10px);
-  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
-  transition: transform 0.4s ease, box-shadow 0.4s ease;
-}
-
-/* Gallery-Like Background Effect */
-article::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: linear-gradient(
-    45deg,
-    rgba(38, 166, 154, 0.05),
-    rgba(208, 212, 216, 0.05)
-  );
-  opacity: 0;
-  transition: opacity 0.4s ease;
-  border-radius: 0.75rem;
-  z-index: -1;
-}
-
-article:hover::before {
-  opacity: 1;
+  color: #FFFF66;
 }
 
 /* Footer */
 footer {
   text-align: center;
-  padding: 2.5rem;
-  background: #121212; /* Obsidian Black for a dramatic footer */
-  color: #D0D4D8; /* Polished Silver for contrast */
+  padding: 2rem;
+  background: #FF69B4;
+  color: #800080;
   font-size: 0.9rem;
 }
 
 footer a {
-  color: #FF5E62; /* Vibrant Coral for links */
+  color: #32CD32;
   text-decoration: none;
   transition: color 0.3s ease;
 }
 
 footer a:hover {
-  color: #D0D4D8; /* Polished Silver for hover effect */
-}
-
-footer a:focus {
-  outline: 2px solid #FF5E62; /* Vibrant Coral for focus visibility */
-  outline-offset: 2px;
+  color: #FFFF66;
 }
 
 /* Links */
 a, a:visited, a:hover, a:focus, a:link, a:active {
-  color: #FF5E62; /* Vibrant Coral for links */
-  font-weight: 500;
+  color: #32CD32;
   text-decoration: none;
-  transition: color 0.3s ease, border-bottom 0.3s ease;
+  transition: color 0.3s ease;
 }
 
 a:hover, a:focus {
-  color: #D0D4D8; /* Polished Silver on hover/focus */
-  text-decoration: underline;
-  border-bottom: 1px solid #FF5E62;
+  color: #FFFF66;
 }
 
 /* Responsive Design */
-@media (max-width: 600px) {
+@media (max-width: 768px) {
+  header {
+    padding: 1rem;
+  }
+
   header h1 {
     font-size: 1.8rem;
   }
 
   nav a {
     margin: 0 0.5rem;
-    font-size: 0.9rem;
-  }
-
-  article {
-    padding: 2rem;
-  }
-
-  article h2 {
-    font-size: 1.8rem;
-  }
-
-  article h3 {
-    font-size: 1.4rem;
-  }
-
-  img {
-    max-width: 100%;
-  }
-}
-
-/* Accessibility Enhancements */
-:focus {
-  outline: 2px solid #FF5E62; /* Vibrant Coral for focus outlines */
-  outline-offset: 2px;
-}
-
-/* Dark Mode Adjustments */
-@media (prefers-color-scheme: dark) {
-  article {
-    background: rgba(18, 18, 18, 0.9); /* Obsidian Black for dark mode articles */
-    color: #D0D4D8; /* Polished Silver for readability */
-  }
-
-  article h2,
-  article h3 {
-    color: #F8F9FA; /* Ivory White for headings in dark mode */
-  }
-
-  article ul li:before {
-    color: #FF5E62; /* Vibrant Coral remains consistent */
+    font-size: 1rem;
   }
 }

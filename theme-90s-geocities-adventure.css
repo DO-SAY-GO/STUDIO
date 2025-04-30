@@ -1,0 +1,207 @@
+/* STUDIO by DOSAYGO Theme - 90s Geocities Adventure */
+/* Inspired by Geocities pages with a travel and adventure vibe */
+/* Palette: Space Black (#000000), Neon Yellow (#FFFF00), Hot Pink (#FF00FF), Lime Green (#00FF00), Sky Blue (#00B7EB) */
+/* Typography: 'VT323' for pixelated retro, 'Comic Sans MS' for 90s body text */
+
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Comic Sans MS', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #FFFF00; /* Neon Yellow for body text */
+  background: #000000 url('https://www.transparenttextures.com/patterns/stardust.png'); /* Space Black with starry texture */
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* Header */
+header {
+  background: #FF00FF; /* Hot Pink for header */
+  padding: 1rem 2rem;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 5px double #00FF00; /* Lime Green double border */
+}
+
+header h1 {
+  font-family: 'VT323', monospace;
+  font-size: 2.5rem;
+  font-weight: 400;
+  color: #00B7EB; /* Sky Blue for contrast */
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  text-shadow: 2px 2px #00FF00; /* Lime Green shadow */
+}
+
+nav {
+  margin: 1rem 0;
+}
+
+nav a {
+  font-family: 'VT323', monospace;
+  color: #00FF00;
+  text-decoration: underline;
+  margin: 0 1.5rem;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #FFFF00;
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+/* Main Content */
+main {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 0 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+article {
+  background: #1C2526;
+  border: 3px solid #00B7EB; /* Sky Blue border */
+  border-radius: 0;
+  padding: 2rem;
+  box-shadow: 5px 5px 0 #FF00FF; /* Hot Pink shadow */
+  position: relative;
+}
+
+article h2 {
+  font-family: 'VT323', monospace;
+  font-size: 2rem;
+  font-weight: 400;
+  color: #FFFF00;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+article h3 {
+  font-family: 'Comic Sans MS', sans-serif;
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #00FF00;
+  margin: 1.5rem 0 0.5rem;
+}
+
+article p {
+  margin-bottom: 1.5rem;
+  text-align: justify;
+}
+
+article ul {
+  list-style-type: none;
+  margin-bottom: 1.5rem;
+}
+
+article ul li {
+  margin-bottom: 1rem;
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+article ul li:before {
+  content: '*';
+  position: absolute;
+  left: 0;
+  color: #FF00FF;
+  font-size: 1.2rem;
+}
+
+/* Author Info */
+.author {
+  font-style: italic;
+  color: #00B7EB;
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+/* Image Placeholders */
+img {
+  display: block;
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  margin: 2rem auto;
+  border: 3px dashed #FFFF00;
+}
+
+/* Code Blocks */
+pre {
+  font-family: 'VT323', monospace;
+  background: #000000;
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+  box-sizing: border-box;
+  overflow-x: auto;
+  border: 2px solid #00FF00;
+}
+
+code {
+  line-height: 1.6;
+  white-space: pre-wrap;
+  word-break: break-word;
+  color: #FFFF00;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 2rem;
+  background: #FF00FF;
+  color: #00B7EB;
+  font-size: 0.9rem;
+}
+
+footer a {
+  color: #FFFF00;
+  text-decoration: underline;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #00FF00;
+}
+
+/* Links */
+a, a:visited, a:hover, a:focus, a:link, a:active {
+  color: #00B7EB;
+  text-decoration: underline;
+  transition: color 0.3s ease;
+}
+
+a:hover, a:focus {
+  color: #FFFF00;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  header {
+    padding: 1rem;
+  }
+
+  header h1 {
+    font-size: 1.8rem;
+  }
+
+  nav a {
+    margin: 0 0.5rem;
+    font-size: 1rem;
+  }
+}
